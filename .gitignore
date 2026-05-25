@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+lambda_pkg/
+lambda.zip
+results.jtl
+report/
+*.log
